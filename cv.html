@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samet Baş - Özgeçmiş</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.4;
+            color: #222;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px 10px;
+            font-size: 14px;
+            /* Yazı boyutu küçültüldü */
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px 40px;
+            /* İç boşluklar daraltıldı */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #2c3e50;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin: 0 0 5px 0;
+            font-size: 2.2em;
+            /* Başlık boyutu ayarlandı */
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            color: #444;
+            font-size: 0.95em;
+        }
+
+        .contact-info span {
+            margin: 0 8px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.15em;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 3px;
+            margin-top: 15px;
+            /* Bölümler arası boşluk azaltıldı */
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .section-content {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin: 0 0 5px 0;
+            text-align: justify;
+        }
+
+        .item {
+            margin-bottom: 10px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            color: #2c3e50;
+            font-size: 1.05em;
+        }
+
+        .item-date {
+            color: #555;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+
+        .item-subtitle {
+            font-style: italic;
+            color: #444;
+            margin-bottom: 4px;
+            font-size: 0.95em;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .skills-list p {
+            margin-bottom: 3px;
+        }
+
+        .skills-list strong {
+            color: #2980b9;
+            display: inline-block;
+            width: 170px;
+        }
+
+        /* Yazdırma (PDF) Ayarları - Tek sayfaya sığdırmak için kritik kısım */
+        @media print {
+            @page {
+                margin: 0.8cm;
+            }
+
+            /* PDF kenar boşlukları */
+            body {
+                background-color: #fff;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+                border-top: 5px solid #2c3e50;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cv-container">
+        <header>
+            <h1>Samet Baş</h1>
+            <div class="contact-info">
+                <span>📍 Isparta</span> |
+                <span>📞 5011553848</span> |
+                <span>✉️ basabdussamed@gmail.com</span>
+            </div>
+        </header>
+
+        <div class="section-content">
+            <h2>Kişisel Özet</h2>
+            <p>Kütahya Dumlupınar Üniversitesi Bilgisayar Mühendisliği bölümünden yüksek onur derecesiyle (3.54 GPA)
+                mezun, C# ve Unity alanında uzmanlaşmış yazılım geliştiricisi. Staj ve bireysel projeleri aracılığıyla
+                web geliştirme (ASP.NET), veritabanı yönetimi ve eğitici oyun programlama süreçlerinde pratik deneyim
+                kazanmıştır. Versiyon kontrol sistemlerine ve uygulama yayınlama süreçlerine hakimdir. Yeni
+                teknolojilere, takım içi proje yönetim araçlarına ve geliştirme ortamlarına hızla adapte olabilen; yapay
+                zeka (AI) araçlarını kodlama ve problem çözme süreçlerine entegre ederek verimli sonuçlar üreten
+                analitik bir yapıya sahiptir.</p>
+        </div>
+
+        <div class="section-content">
+            <h2>Eğitim</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Kütahya Dumlupınar Üniversitesi</span>
+                    <span class="item-date">Mezuniyet: 2025</span>
+                </div>
+                <div class="item-subtitle">Bilgisayar Mühendisliği (Lisans) - GPA: 3.54</div>
+            </div>
+        </div>
+
+        <div class="section-content">
+            <h2>İş ve Staj Deneyimi</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Arhan Teknoloji</span>
+                    <span class="item-date">Haziran 2025 – Temmuz 2025</span>
+                </div>
+                <div class="item-subtitle">Yazılım Geliştirme Stajyeri</div>
+                <ul>
+                    <li>Çocuklara algoritma mantığını ve temel kodlamayı öğretmek amacıyla Unity (C#) kullanılarak 3D
+                        bir "Robot Kodlama Oyunu" geliştirildi.</li>
+                    <li>Oyuncuların hedefe ulaşmak için kendi kod dizilimlerini (mantıksal blokları) oluşturdukları oyun
+                        mekanikleri tasarlandı ve kodlandı.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Verkosis</span>
+                    <span class="item-date">Temmuz 2024 – Ağustos 2024</span>
+                </div>
+                <div class="item-subtitle">Yazılım ve Siber Güvenlik Stajyeri</div>
+                <ul>
+                    <li>Temel siber güvenlik prensipleri ve uygulamaları üzerine kapsamlı eğitimler alındı.</li>
+                    <li>Kullanıcıların diyet süreçlerini takip edebilmeleri amacıyla ASP.NET kullanılarak bir web
+                        projesi sıfırdan geliştirildi.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-content">
+            <h2>Teknik Yetenekler</h2>
+            <div class="skills-list">
+                <p><strong>Ana Yetkinlikler:</strong> C#, Unity (3D/2D Oyun ve Uygulama Geliştirme)</p>
+                <p><strong>Web & Scripting:</strong> ASP.NET, HTML, CSS, JavaScript, Python</p>
+                <p><strong>Veritabanı & Mimari:</strong> SQL (İlişkisel), Firebase (NoSQL), Entity Framework (ORM), REST
+                    API, CRUD</p>
+                <p><strong>Araçlar & Yayınlama:</strong> Git, GitHub, Google Play Console, Web Hosting, Terminal (CLI)
+                </p>
+                <p><strong>Metodoloji & Soft Skills:</strong> Yapay Zeka Destekli Geliştirme, Hızlı Adaptasyon, Takım
+                    Çalışması
+                </p>
+            </div>
+        </div>
+
+        <div class="section-content">
+            <h2>Öne Çıkan Projeler</h2>
+            <ul>
+                <li><strong>Eğitici 3D Robot Oyunu (Unity & C#):</strong> Çocuklar için algoritmik düşünmeyi geliştiren,
+                    hedef odaklı 3D simülasyon ve kodlama oyunu.</li>
+                <li><strong>Diyet Takip Sistemi (ASP.NET):</strong> Kullanıcı odaklı diyet programı ve süreç yönetimi
+                    sağlayan web tabanlı uygulama.</li>
+                <li><strong>Yönetim ve Otomasyon:</strong> HTML/JS/Firebase destekli filo yönetim sistemleri, Python ile
+                    fatura veri çıkarma otomasyonu.</li>
+                <li><strong>Oyun Geliştirme:</strong> Platform mekanikleri içeren 2D macera oyunları ve sayısal mantığa
+                    dayalı strateji odaklı bulmaca oyunları.</li>
+            </ul>
+        </div>
+
+        <div class="section-content">
+            <h2>Yabancı Dil</h2>
+            <ul>
+                <li><strong>İngilizce:</strong> İyi Seviye (Okuma, Yazma ve Konuşma)</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
